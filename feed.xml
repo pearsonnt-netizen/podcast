@@ -6,7 +6,7 @@
     <atom:link href="https://pearsonnt-netizen.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles, notes and documents, read aloud.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 15:17:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:58:04 +0000</lastBuildDate>
     <image>
       <url>https://pearsonnt-netizen.github.io/podcast/cover.png</url>
       <title>My Reading List</title>
@@ -17,6 +17,14 @@
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Psychiatry Weekly: No Verified News, One Deadline</title>
+      <description>&lt;p&gt;The research behind this week&#x27;s brief could not confirm any new developments since November 23, so this short episode is upfront about that. It counts down the DEA telemedicine deadline, revisits the CTE plasma tau caveat, and recaps recent items for context.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.psychiatrictimes.com/view/morning-rounds-news-from-november-9-16&quot;&gt;Morning Rounds: News From November 9-16&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <guid isPermaLink="false">3a546b2e-a008-4a13-aa23-663436bdc07d</guid>
+      <pubDate>Mon, 30 Nov 2026 14:58:02 +0000</pubDate>
+      <enclosure url="https://github.com/pearsonnt-netizen/podcast/releases/download/audio-2026-11/2026-11-30-psychiatry-weekly-no-verified-news-one-deadline.m4a" length="4663393" type="audio/x-m4a"/>
+      <itunes:duration>566</itunes:duration>
+    </item>
     <item>
       <title>Psychiatry Weekly: CTE Blood Markers, and the DEA Telemedicine Cliff</title>
       <description>&lt;p&gt;Two JAMA studies find a plasma tau marker elevated in autopsy-confirmed advanced CTE, but it is not a clinical test. Plus falling overdose deaths, a methadone dose and quality-of-life study, and five weeks left on DEA telemedicine flexibilities.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.bumc.bu.edu/camed/news-events/articles/2026/new-study-identifies-blood-test-that-may-detect-cte-during-life/&quot;&gt;New Study Identifies Blood Test that May Detect CTE During Life (Boston University CAMed press release, Nov 19, 2026)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://bostonglobe.com/2026/11/19/metro/cte-diagnosis-blood-test-bu&quot;&gt;Experts have for decades wanted to diagnose CTE in living people. BU researchers may have found a way. (Boston Globe, Nov 19, 2026)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://nationalgeographic.com/health/article/cte-blood-test-diagnosis-brain-disease&quot;&gt;A New Discovery Could Finally Make It Possible to Diagnose CTE (National Geographic, Nov 20, 2026)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.whitehouse.gov/releases/2026/11/u-s-drug-overdose-deaths-decrease-for-18th-consecutive-month-under-trump-administration/&quot;&gt;U.S. Drug Overdose Deaths Decrease for 18th Consecutive Month Under Trump Administration (White House ONDCP, Nov 16, 2026)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://today.uconn.edu/2026/11/increasing-methadone-doses-associated-with-improved-quality-of-life&quot;&gt;Increasing Methadone Doses Associated with Improved Quality of Life (UConn Today, Nov 17, 2026)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://morrowcounsel.com/writing/dea-telemedicine-prescribing-december-31-2026/&quot;&gt;The DEA telemedicine cliff: what ends December 31, 2026 (Morrow, Oct 21, 2026)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.psychiatrictimes.com/view/morning-rounds-news-from-november-9-16&quot;&gt;Morning Rounds: News From November 9-16 (Psychiatric Times, Nov 16, 2026)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://blogs.bcm.edu/2026/11/11/va-trial-to-study-effects-of-glp-1s-for-alcohol-use-disorder/&quot;&gt;VA trial to study effects of GLP-1s for alcohol use disorder among veterans (Baylor College of Medicine, Nov 11, 2026; headline and search snippet only)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>

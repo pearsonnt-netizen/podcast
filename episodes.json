@@ -1,5 +1,23 @@
 [
   {
+    "guid": "3a546b2e-a008-4a13-aa23-663436bdc07d",
+    "title": "Psychiatry Weekly: No Verified News, One Deadline",
+    "description": "The research behind this week's brief could not confirm any new developments since November 23, so this short episode is upfront about that. It counts down the DEA telemedicine deadline, revisits the CTE plasma tau caveat, and recaps recent items for context.",
+    "file": "episodes/2026-11-30-psychiatry-weekly-no-verified-news-one-deadline.m4a",
+    "size": 4663393,
+    "duration": 566,
+    "published": "2026-11-30T14:58:02+00:00",
+    "source_url": "",
+    "sources": [
+      {
+        "title": "Morning Rounds: News From November 9-16",
+        "url": "https://www.psychiatrictimes.com/view/morning-rounds-news-from-november-9-16"
+      }
+    ],
+    "audio_url": "https://github.com/pearsonnt-netizen/podcast/releases/download/audio-2026-11/2026-11-30-psychiatry-weekly-no-verified-news-one-deadline.m4a",
+    "asset": 813143286
+  },
+  {
     "guid": "fb2026d4-a138-4e20-b2da-da88d9fa2cd5",
     "title": "Psychiatry Weekly: CTE Blood Markers, and the DEA Telemedicine Cliff",
     "description": "Two JAMA studies find a plasma tau marker elevated in autopsy-confirmed advanced CTE, but it is not a clinical test. Plus falling overdose deaths, a methadone dose and quality-of-life study, and five weeks left on DEA telemedicine flexibilities.",
