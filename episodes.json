@@ -1,5 +1,79 @@
 [
   {
+    "guid": "747231dc-a5ce-42ef-be62-f1aef8313699",
+    "title": "Psychiatry Weekly: Pemvidutide, Pregnenolone, and Final Overdose Data",
+    "description": "Pemvidutide gets Breakthrough designation for alcohol use disorder, an AJP dose-finding trial of pregnenolone, and final CDC data showing overdose deaths fell 13 percent in 2025. Plus the first generic Spravato, accelerated TMS clearance, and a round-up.",
+    "file": "episodes/2026-12-22-psychiatry-weekly-pemvidutide-pregnenolone-and-final-overdos.m4a",
+    "size": 6470386,
+    "duration": 784,
+    "published": "2026-12-22T19:56:48+00:00",
+    "source_url": "",
+    "sources": [
+      {
+        "title": "Altimmune Receives FDA Breakthrough Therapy Designation for Pemvidutide in Alcohol Use Disorder",
+        "url": "https://www.globenewswire.com/news-release/2026/12/21/3425079/0/en/altimmune-receives-fda-breakthrough-therapy-designation-for-pemvidutide-in-alcohol-use-disorder.html"
+      },
+      {
+        "title": "Pemvidutide for Alcohol Use Disorder Receives FDA Breakthrough Therapy Designation (Psychiatric Times)",
+        "url": "https://www.psychiatrictimes.com/view/pemvidutide-for-alcohol-use-disorder-receives-fda-breakthrough-therapy-designation"
+      },
+      {
+        "title": "UPDATE: Altimmune (ALT) - The Second Breakthrough",
+        "url": "https://biotechdistilled.substack.com/p/update-altimmune-alt-the-second-breakthrough"
+      },
+      {
+        "title": "A Dose-Finding Randomized Controlled Trial of Pregnenolone in the Treatment of Alcohol Use Disorder (AJP)",
+        "url": "https://psychiatryonline.org/doi/10.1176/appi.ajp.20260018"
+      },
+      {
+        "title": "A Dose-Finding Randomized Controlled Trial of Pregnenolone in the Treatment of Alcohol Use Disorder (PubMed)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155464"
+      },
+      {
+        "title": "Experimental Pregnenolone May Benefit Individuals With AUD (Psychiatric News)",
+        "url": "https://alert.psychnews.org/experimental-pregnenolone-may-benefit-individuals-with-aud"
+      },
+      {
+        "title": "Using naturally occurring steroids to treat alcohol use disorder (MedicalXpress)",
+        "url": "https://medicalxpress.com/news/2026-12-naturally-steroids-alcohol-disorder.html"
+      },
+      {
+        "title": "U.S. Life Expectancy Marks Another Record High as Drug Overdose Deaths Fall in 2025 (CDC NCHS)",
+        "url": "https://www.cdc.gov/nchs/pressroom/releases/20261217.html"
+      },
+      {
+        "title": "Drug Overdose Deaths in the United States, 2024-2025 (NCHS Data Brief 580)",
+        "url": "https://www.cdc.gov/nchs/products/databriefs/db580.htm"
+      },
+      {
+        "title": "US Drug Overdose Death Rate Fell 13% in 2025, According to CDC Data (Psychiatric Times)",
+        "url": "https://www.psychiatrictimes.com/view/us-drug-overdose-death-rate-fell-13-in-2025-according-to-cdc-data"
+      },
+      {
+        "title": "US Drug Overdose Deaths Reach Lowest Point Since 2016 (White House/ONDCP)",
+        "url": "https://www.whitehouse.gov/releases/2026/12/us-drug-overdose-deaths-reach-lowest-point-since-2016-dropping-for-19th-consecutive-month-under-president-trump/"
+      },
+      {
+        "title": "FDA Approves Generic Nasal Spray for Treatment-Resistant Depression, To Be Administered Only by Healthcare Provider (FDA)",
+        "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare"
+      },
+      {
+        "title": "FDA approves 1st generic nasal spray to treat depression (Becker's)",
+        "url": "https://www.beckershospitalreview.com/pharmacy/fda-approves-1st-generic-nasal-spray-to-treat-depression/"
+      },
+      {
+        "title": "FDA approves Hikma's generic of J&J's nasal spray for depression (Reuters via KELO)",
+        "url": "https://kelo.com/2026/12/21/fda-approves-hikmas-generic-of-jjs-nasal-spray-for-depression/"
+      },
+      {
+        "title": "FDA Clears Accelerated NeuroStar TMS for Major Depressive Disorder (HCPLive)",
+        "url": "https://www.hcplive.com/view/fda-clears-accelerated-neurostar-tms-major-depressive-disorder"
+      }
+    ],
+    "audio_url": "https://github.com/pearsonnt-netizen/podcast/releases/download/audio-2026-12/2026-12-22-psychiatry-weekly-pemvidutide-pregnenolone-and-final-overdos.m4a",
+    "asset": 923632547
+  },
+  {
     "guid": "9b77ef98-f49d-42d7-936c-524899ee1c02",
     "title": "Psychiatry Weekly: DEA Telemedicine Rule Final, and Bretisilocin Phase 2",
     "description": "The DEA finalizes a permanent special registration pathway for telemedicine prescribing of controlled substances. Plus mixed phase 2 data for bretisilocin, two opioid agonist therapy studies, and an AI neuropathology study in young athletes.",
